@@ -320,7 +320,7 @@ The [z/OS argument parsing library (libzosargp, zosargp)](lib/zosargp.rexx) is a
 
   - Requires `global_vars.rexx` and `zoscore.rexx` libraries.
 
-> **Note:** A historical or common pattern with REXX mainframe development that I have experienced is that nearly every program/script one may encounter will potentially implement a different form or style of argument parsing (input handling), which leads to an overall inconsistency across projects built with the language. This library aims to prevent inconsistency by providing mainframe developers with a portable and practical library for managing input parameters, similar to other well-known programming languages such as Python, Java, Golang, C, etc.
+> **Note:** A common and historical pattern with REXX mainframe development is that nearly every program/script one may encounter will potentially implement a different form or style of argument parsing (input handling), which leads to an overall inconsistency across projects built with the language. This library aims to prevent inconsistency by providing mainframe developers with a portable and practical library for managing input parameters, similar to other well-known programming languages such as Python, Java, Golang, C, etc.
 
 #### Function Reference
 
@@ -387,7 +387,7 @@ call argparse_cleanup
 
 #### Supply-Option Syntax Reference
 
-The `ZOSARGP` argument parsing library allows for several syntax variations when supplying command line arguments to programs: TSO-style, POSIX-style, or a hybrid approach. The table below describes the basic syntax options for providing arguments to a program using this library, and is also available for reference within the `zosargp.rexx` help menu function (e.g. providing the `-h`, `--help`, or `help` argument to a program will also display a version of the table data as seen below, for user reference).
+The `zosargp.rexx` argument parsing library accepts several syntax variations when supplying command line arguments to programs: TSO-style, POSIX-style, or a hybrid approach. The table below describes the basic syntax options for providing arguments to a program using this library, and is also available for reference within the `zosargp.rexx` help menu function (e.g. providing the `-h`, `--help`, or `help` argument to a program will also display a version of the table data as seen below, for user reference).
 
 | Environment | Format |
 |-------------|--------|
@@ -406,25 +406,25 @@ env = environment_getaddress('DEBUG')
 rc  = dataset_testexistence('SYS1.PARMLIB', 'DEBUG')
 ```
 
-> **Parsability factor:** `log_debug` output is prefixed with a stylized `_> DEBUG:` tag and can be grepped or filtered from normal program output in UNIX environments. Combining this with REXX's built-in `TRACE I` provides very precise execution tracing.
+> **Note:** `log_debug` output is prefixed with a stylized `_> DEBUG:` tag and can be grepped or filtered from normal program output in UNIX environments. Combining this with REXX's built-in `TRACE I` provides very precise execution tracing.
 
 ---
 
 ## Security Model
 
-**TLDR:** The overall security philosophy associated with this style and methodology of REXX programming is essentially that all potentially unsafe operations should be handled and prevented by the limitations built within the library by default. The developer should have to either build their code around the existing limitations, or explicitly modify library source code to behave otherwise.
+### TLDR 
 
-### Security Philosophy
-
-The security philosophy regarding this library and general REXX mainframe development is that by providing security checks and strong debugging capabilities directly within the libraries themselves (that would otherwise need to be manually written every time a program or script is being built), there is less burden on the developer to physically and mentally plan security components such as validations, input sanitization, and consistency maintenance upfront - allowing for more focus on core program logic and results.
+The security methodology associated with this style of REXX programming is based on the core concept that all potentially unsafe operations should be handled or prevented by the limitations and guardrails set within the library by default. The developer should have to either build their code around the existing limitations, or explicitly modify library source code to behave otherwise.
 
   - If a programmer is developing code that utilizes this library according to the proper implementation and usage guidelines (as outlined throughout this documentation), then the path of least resistance should lead to safer code - secure patterns should be the default, and bypassing guardrails will require deliberate, explicit modification.
 
-### Security Methodology and Application
+> **Note:** Unlike other programming languages that already provide several standard libraries/modules and wrappers for handling these types of common situations, the REXX programming language implementations on mainframe operating systems can sometimes be very barebones/limited in terms of libraries, and some environments may often include nothing more than a REXX interpreter or compiler. As a byproduct of these circumstances, most REXX mainframe development requires more upfront labor to create secure routines for performing what would otherwise already be included in a standard library with other programming languages. Put more simply, when a developer is re-inventing the wheel every time a new tool/program needs to be created, the margin for errors or bugs greatly increases.
 
-By following the aformentioned philosophy, the libraries generally attempt to provide safer functions by default and will require the developer to make explicit changes to security components as necessary, which would ideally cause the developer to be more aware of the changes to safeguards that they are making *or* draw specific attention to areas of the libraries that have been modified.
+### Security Philosophy
 
-> **Note:** Unlike other programming languages that already provide several standard libraries/modules and wrappers for handling these types of situations, the REXX programming language (specifically on mainframe operating systems) can sometimes be very barebones/limited in terms of libraries, and may often include only a REXX interpreter or compiler - nothing else.
+The security philosophy regarding this REXX library is that by providing security checks and strong debugging capabilities directly within the libraries themselves (that would otherwise need to be manually written every time a program or script is being built), there is less burden on the developer to physically and mentally plan security components such as validations, input sanitization, and consistency maintenance upfront - allowing for more focus on core program logic and results.
+
+By following this philosophy, the libraries generally attempt to provide safer functions by default and will require the developer to make explicit changes to security components as necessary, which would ideally cause the developer to be more aware of the changes to safeguards that they are making *or* draw specific attention to areas of the libraries that have been modified.
 
 ### Technical Security Integrations
 
