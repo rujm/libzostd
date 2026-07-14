@@ -318,7 +318,7 @@ All log functions validate and truncate messages to `GLOBAL.LIMITS_MAX_STRING_LE
 
 The [z/OS argument parsing library (libzosargp, zosargp)](lib/zosargp.rexx) is a simple argument parsing library implementation for REXX programs, with the primary goal being to standardize argument parsing across different z/OS environments. This implementation supports both TSO-style (`OPTION=value`) and POSIX-style (`--option=value` or `-o=value`) argument syntax parsing, so that programs and scripts can parse arguments easily from within both UNIX (via the `$PATH` variable) and TSO/E (via the `SYSEXEC` concatenation) environments.
 
-  - **Requires** `global_vars.rexx` **and** `zoscore.rexx` libraries.
+  - Requires `global_vars.rexx` and `zoscore.rexx` libraries.
 
 > **Note:** A historical or common pattern with REXX mainframe development that I have experienced is that nearly every program/script one may encounter will potentially implement a different form or style of argument parsing (input handling), which leads to an overall inconsistency across projects built with the language. This library aims to prevent inconsistency by providing mainframe developers with a portable and practical library for managing input parameters, similar to other well-known programming languages such as Python, Java, Golang, C, etc.
 
