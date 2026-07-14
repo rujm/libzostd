@@ -14,7 +14,7 @@ The purpose of this library, at its core, is to simplify REXX development on z/O
 - [Repository Structure](#repository-structure)
 - [Quick Start](#quick-start)
   - [Developing without the template sample](#developing-without-the-template-sample)
-- [Library Documentation](#library-documentation)
+- [Documentation](#documentation)
   - [Static Inclusion Pattern](#static-inclusion-pattern)
   - [Global Variables](#global-variables)
   - [z/OS Core Library](#zos-core-library)
@@ -42,26 +42,21 @@ The purpose of this library, at its core, is to simplify REXX development on z/O
 
 ## Repository Structure
 
-`lib/` 
-  - source library code files and dependencies;
-
-`lib/global_vars.rexx` 
-  - shared constants (include first);
-
-`lib/zoscore.rexx` 
-  - foundation library (include second);
-
-`lib/zosargp.rexx` 
-  - argument parsing;
-
-`sample/` 
-  - example code implementations and demos;
-
-`sample/template.rexx` 
-  - complete runnable demo + starting point;
-
-`libzostd.rexx` 
-  - main static library file, all library components combined;
+```
+libzostd/
+├── libzostd.rexx          Main static library file, all components combined;
+│
+├── lib/
+│   ├── global_vars.rexx   Shared constant variables definitions for libraries;
+│   ├── zoscore.rexx       Foundational base REXX library for z/OS; 
+│   └── zosargp.rexx       Argument parsing REXX library for z/OS;
+│
+├── sample/
+│   └── template.rexx      Consumer sample template and executable demo;
+│
+└── scripts/               Repository helper scripts;
+    └── copy-lib2pds.sh    Upload library members to a z/OS PDS via USS;
+```
 
 ---
 
@@ -77,7 +72,7 @@ If you only need the static library artifact (e.g. to drop into a PDS or to impl
 
 ---
 
-## Library Documentation
+## Documentation
 ### Static Inclusion Pattern
 
 These code libraries provided in this repository are considered to be *static*, mainly because mainframe REXX has no standardized 'include' or 'import' mechanism as you would typically find with other programming languages. 
