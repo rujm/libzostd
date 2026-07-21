@@ -34,7 +34,7 @@ The purpose of this library, at its core, is to simplify REXX development on z/O
 | `lib/zoscore.rexx` | `ZOSCORE` | Foundation library: environment, datasets, jobs, utilities, logging |
 | `lib/zosargp.rexx` | `ZOSARGP` | Standardized POSIX-style argument parsing for TSO, ISPF, MVS, and USS environments |
 | `libzostd.rexx` | `LIBZOSTD` | All three combined in one file (the main static library artifact) |
-| `sample/template.rexx` | `TEMPLATE` | Complete working program template and usage demo |
+| `samples/template.rexx` | `TEMPLATE` | Complete working program template and usage demo |
 
 > **Dependency order:** `global_vars.rexx` -> `zoscore.rexx` -> `zosargp.rexx` (each library depends on the one before it).
 
@@ -51,7 +51,7 @@ libzostd/
 │   ├── zoscore.rexx       Foundational base REXX library for z/OS; 
 │   └── zosargp.rexx       Argument parsing REXX library for z/OS;
 │
-├── sample/
+├── samples/
 │   └── template.rexx      Consumer sample template and executable demo;
 │
 └── scripts/               Repository helper scripts;
@@ -62,7 +62,7 @@ libzostd/
 
 ## Quick Start
 
-The fastest way to start developing a new z/OS REXX program that utilizes this library is to copy `sample/template.rexx` and modify the variables `PROGRAM_NAME`, `PROGRAM_DESC`, and the `argparse_addoption` calls in the `main:` function.  Everything else (global vars, all library subroutines) is already prepared for use. After this, the core logic and code can be built or integrated around the rest of the template.
+The fastest way to start developing a new z/OS REXX program that utilizes this library is to copy `samples/template.rexx` and modify the variables `PROGRAM_NAME`, `PROGRAM_DESC`, and the `argparse_addoption` calls in the `main:` function.  Everything else (global vars, all library subroutines) is already prepared for use. After this, the core logic and code can be built or integrated around the rest of the template.
 
 ### Developing without the template sample
 
@@ -79,7 +79,7 @@ The code libraries provided in this repository are considered to be *static*, ma
 
 Global variable assignments must appear **before** the first subroutine call, at the top of the program. Library subroutines must appear **after** your `exit` statement so they are never executed as inline code, only via function calls (`call`). With regard to using this library, the best practice is to build a `main:` function underneath the global variable definitions which can be used for isolating the core program logic.
 
-  - See the [Sample LibzOStd Template](sample/template.rexx) file, which demonstrates this pattern in full effect.
+  - See the [Sample LibzOStd Template](samples/template.rexx) file, which demonstrates this pattern in full effect.
 
 **Example:** The layout for statically including the code into a program or script is always:
 
