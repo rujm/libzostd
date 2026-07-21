@@ -1,7 +1,7 @@
 /* REXX */
 /*****************************************************************************/
 /*                                                                           */
-/* Copyright 2025 JamWare                                                    */
+/* Copyright 2025 jam-ware                                                   */
 /*                                                                           */
 /*  Licensed under the Apache License, Version 2.0 (the "License");          */
 /*  you may not use this file except in compliance with the License.         */
@@ -33,7 +33,7 @@
 /* Program: libzostd                                        Date: 2026-07-12 */
 /* Version: 2.0.0                                                            */
 /* File: libzostd.rexx                                                       */
-/* Author: JamWare (devops@jam-ware.com)                                     */
+/* Author: jam-ware (devops@jam-ware.com)                                    */
 /*                                                                           */
 /* Purpose: z/OS REXX standard library, see README file for more info.       */
 /*                                                                           */
