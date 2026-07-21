@@ -1,7 +1,7 @@
 /* REXX */
 /*****************************************************************************/
 /*                                                                           */
-/* Copyright 2025 JamWare                                            */
+/* Copyright 2025 jam-ware                                                   */
 /*                                                                           */
 /*  Licensed under the Apache License, Version 2.0 (the "License");          */
 /*  you may not use this file except in compliance with the License.         */
@@ -33,16 +33,16 @@
 /* Program: zosargp                                         Date: 2026-02-12 */
 /* Version: 1.5.0                                                            */
 /* File: zosargp.rexx                                                        */
-/* Author: JamWare (devops@jam-ware.com)                                     */
+/* Author: jam-ware (devops@jam-ware.com)                                    */
 /*                                                                           */
-/* Purpose: z/OS REXX argument parsing library (TSO, ISPF, MVS, USS).       */
+/* Purpose: z/OS REXX argument parsing library (TSO, ISPF, MVS, USS).        */
 /*                                                                           */
-/* Requires: global_vars.rexx — GLOBAL.RC_* constants must be defined.      */
+/* Requires: global_vars.rexx — GLOBAL.RC_* constants must be defined.       */
 /*           zoscore.rexx    — log_error() function must be available.       */
 /*                                                                           */
 /* Features: (Stable)                                                        */
 /*   v1.5.0  (Current)                                                       */
-/*     - Renamed zosargp; depends on zoscore log_error / GLOBAL.RC_*        */
+/*     - Renamed zosargp; depends on zoscore log_error / GLOBAL.RC_*         */
 /*   v1.3.0                                                                  */
 /*     - Standardized syntax, format, and stylizations                       */
 /*   v1.2.0                                                                  */

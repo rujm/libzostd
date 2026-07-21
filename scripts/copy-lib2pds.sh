@@ -1,7 +1,7 @@
 #!/bin/sh
 ##############################################################################
 #                                                                            #
-# Copyright 2025 JamWare                                                     #
+# Copyright 2025 jam-ware                                                    #
 #                                                                            #
 #  Licensed under the Apache License, Version 2.0 (the "License");           #
 #  you may not use this file except in compliance with the License.          #
@@ -34,18 +34,18 @@
 # Program: copy-lib2pds                                    Date: 2025-06-23  #
 # Version: 1.0.0                                                             #
 # File: copy-lib2pds.sh                                                      #
-# Author: JamWare (devops@jam-ware.com)                                      #
+# Author: jam-ware (devops@jam-ware.com)                                     #
 #                                                                            #
-# Purpose: Copies libzostd library files (libzostd.rexx, global_vars.rexx,  #
-#   zosargp.rexx, zoscore.rexx) from the repository into a z/OS PDS as      #
-#   members LIBZOSTD, GLBLVARS, ZOSARGP, and ZOSCORE respectively. Uses     #
+# Purpose: Copies libzostd library files (libzostd.rexx, global_vars.rexx,   #
+#   zosargp.rexx, zoscore.rexx) from the repository into a z/OS PDS as       #
+#   members LIBZOSTD, GLBLVARS, ZOSARGP, and ZOSCORE respectively. Uses      #
 #   dcp (ZOAU) when available, falls back to the standard cp //DSN USS       #
 #   syntax for z/OS if dcp is not installed.                                 #
 #                                                                            #
 # Usage Examples:                                                            #
 #   ./copy-lib2pds.sh --help                                                 #
-#   ./copy-lib2pds.sh -v 'IBMUSER.PROJECT1.REXX'                            #
-#   ./copy-lib2pds.sh --dry-run 'IBMUSER.PROJECT1.REXX'                     #
+#   ./copy-lib2pds.sh -v 'IBMUSER.PROJECT1.REXX'                             #
+#   ./copy-lib2pds.sh --dry-run 'IBMUSER.PROJECT1.REXX'                      #
 #                                                                            #
 # z/OS USS Notes (read before you assume this behaves like Linux/Unix):      #
 #   - The default z/OS USS shell is IBM's own /bin/sh, which is POSIX-ish    #

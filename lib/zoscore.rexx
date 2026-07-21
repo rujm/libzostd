@@ -1,7 +1,7 @@
 /* REXX */
 /*****************************************************************************/
 /*                                                                           */
-/* Copyright 2025 JamWare                                                    */
+/* Copyright 2025 jam-ware                                                   */
 /*                                                                           */
 /*  Licensed under the Apache License, Version 2.0 (the "License");          */
 /*  you may not use this file except in compliance with the License.         */
@@ -33,7 +33,7 @@
 /* Program: zoscore                                         Date: 2026-02-12 */
 /* Version: 1.5.0                                                            */
 /* File: zoscore.rexx                                                        */
-/* Author: JamWare (devops@jam-ware.com)                                     */
+/* Author: jam-ware (devops@jam-ware.com)                                    */
 /*                                                                           */
 /* Purpose: z/OS REXX foundation library: environment detection, dataset     */
 /*          operations, job monitoring, utility helpers, and output logging. */

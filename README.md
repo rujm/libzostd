@@ -1,6 +1,6 @@
 # libzostd
 
-**libzostd** is a collection of REXX utility libraries that provide a foundation for cross-environment development on z/OS mainframes. The functions and wrappers included in these libraries can be used for environment detection, dataset operations, job monitoring, argument parsing, output logging, and more.
+**libzostd (Library for z/OS STanDard utilities)** is a collection of REXX utility libraries that provide a foundation for cross-environment development on z/OS mainframes. The functions and wrappers included in these libraries can be used for environment detection, dataset operations, job monitoring, argument parsing, output logging, and more.
 
 The purpose of this library, at its core, is to simplify REXX development on z/OS mainframes through standardization and interoperability. The code components provided with this repository can be used by z/OS programmers of varying skill levels in order to easily plan, develop, and deploy different types of programs or scripts. These libraries have been built to operate identically across the TSO/E, ISPF, MVS, and UNIX System Services (USS/OMVS) environments and to be highly portable.
 

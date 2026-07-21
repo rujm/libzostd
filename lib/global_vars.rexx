@@ -1,7 +1,7 @@
 /* REXX */
 /*****************************************************************************/
 /*                                                                           */
-/* Copyright 2025 JamWare                                                    */
+/* Copyright 2025 jam-ware                                                   */
 /*                                                                           */
 /*  Licensed under the Apache License, Version 2.0 (the "License");          */
 /*  you may not use this file except in compliance with the License.         */
@@ -20,10 +20,10 @@
 /* Program: global_vars                                     Date: 2026-02-12 */
 /* Version: 1.5.0                                                            */
 /* File: global_vars.rexx                                                    */
-/* Author: JamWare (devops@jam-ware.com)                                     */
+/* Author: jam-ware (devops@jam-ware.com)                                    */
 /*                                                                           */
 /* Purpose: Shared global constants, return codes, limits, and character     */
-/*          validation sets used by all rexx-libzostd library components.   */
+/*          validation sets used by all rexx-libzostd library components.    */
 /*                                                                           */
 /* Usage:   Include at the top of your consumer script, before any calls to  */
 /*          zoscore or zosargp functions. Extend as needed for your own      */
