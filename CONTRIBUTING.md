@@ -1,6 +1,6 @@
 # Contributing to libzostd
 
-Thank you for your interest in contributing to libzostd. This library exists to simplify REXX development on z/OS by providing a shared, well-tested foundation of common utility functions. Contributions that expand that foundation — new wrappers, new utility functions, corrections, and documentation improvements — are welcome.
+Thank you for your interest in contributing to libzostd. This library exists to simplify REXX development on z/OS by providing a shared, well-tested foundation of common utility functions. Contributions that expand that foundation, such as new wrappers, new utility functions, corrections, and documentation improvements, are all welcome.
 
 ---
 
@@ -128,7 +128,7 @@ If you do not have access to a live z/OS system, note this in your pull request.
 
 ## Commit Messages
 
-Use the imperative present tense and keep the subject line under 72 characters:
+Please try to use the imperative present tense and keep the subject line under 72 characters:
 
 ```
 add dataset_copysequential() to zoscore for USS-to-PDS copy
@@ -140,4 +140,4 @@ Prefix documentation-only changes with `docs:`. Prefix bug fixes with `fix:`. Ne
 
 ---
 
-Questions or discussion that don't fit a bug report or function suggestion? Open a [GitHub Discussion](../../discussions) or reach out via the contact on the repository profile.
+Questions or discussion that don't fit a bug report or function suggestion? Open a GitHub Discussion or reach out via the contact on the repository profile.
